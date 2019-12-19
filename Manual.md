@@ -11,7 +11,7 @@ Wenix - это набор PowerShell / cmd скриптов и конфигов 
 Впрочем, это не исключает применение Wenix\`а на домашних ПК.
 
 
-## Преимущества
+## Benefits
 
 * установка ОС происходит по принципу LTI (Lite Touch Install), в несколько касаний
     
@@ -152,7 +152,7 @@ Wenix - это набор PowerShell / cmd скриптов и конфигов 
 </details>
 
 
-## Минимальные требования
+## Minimum requirements
     Оперативная память / RAM:     2 GB
     Процессор / CPU:              Intel Core 2 Duo E7500
     Жёсткий диск / Hard drive:    60 GB
