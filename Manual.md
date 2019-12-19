@@ -167,3 +167,7 @@ Wenix - это набор PowerShell / cmd скриптов и конфигов 
 для использования 60 GB SSD нужно переопределить разметку ЖД
 
 по-умолчанию в конфиге `Wenix-Config.psm1` описана разметка 101+ GB ЖД на три раздела
+
+## <a name="section-header">Section Header</a>
+
+Section Header

@@ -14,6 +14,8 @@
 
 * [Минимальные требования](https://github.com/mitmih/Wenix/wiki/Manual#minimum-requirements)
 
+* [section-header](https://github.com/mitmih/Wenix/wiki/Manual#section-header)
+
 
 [Инструкция по сборке winPE](https://github.com/mitmih/Wenix/wiki/Build-WinPE)
 
