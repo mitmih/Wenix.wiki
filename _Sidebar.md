@@ -1,4 +1,4 @@
-[Инструкция по использованию](https://github.com/mitmih/Wenix/wiki/Инструкция-по-использованию)
+[Инструкция по применению](https://github.com/mitmih/Wenix/wiki/Инструкция-по-применению)
 * [Минимальные требования](https://github.com/mitmih/Wenix/wiki/Инструкция#Минимальные-требования)
 * [О проекте](https://github.com/mitmih/Wenix/wiki/Инструкция#О-проекте)
 * [Подготовка](https://github.com/mitmih/Wenix/wiki/Инструкция#Подготовка)
