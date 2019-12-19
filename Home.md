@@ -1,4 +1,4 @@
-[Инструкция по использованию](https://github.com/mitmih/Wenix/wiki/Инструкция-по-использованию)
+[Инструкция по применению](https://github.com/mitmih/Wenix/wiki/Инструкция-по-применению)
 
 [Инструкция по сборке winPE](https://github.com/mitmih/Wenix/wiki/Инструкция-по-сборке-winPE)
 
