@@ -157,7 +157,10 @@ Wenix - это набор PowerShell / cmd скриптов и конфигов 
 </details>
 
 
-## [Минимальные требования](#Minimum-requirements)
+<!-- ## [Минимальные требования](#Minimum-requirements) -->
+<h1 id="Minimum-requirements">
+  Минимальные требования
+</h1>
     Оперативная память / RAM:     2 GB
     Процессор / CPU:              Intel Core 2 Duo E7500
     Жёсткий диск / Hard drive:    60 GB
