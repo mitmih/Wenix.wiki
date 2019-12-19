@@ -1,7 +1,8 @@
-[Инструкция / Manual](https://github.com/mitmih/Wenix/wiki/Инструкция)
+[Инструкция по использованию](https://github.com/mitmih/Wenix/wiki/Инструкция-по-использованию)
 
-[История изменений / ChangeLog](https://github.com/mitmih/Wenix/wiki/История-изменений)
+[Инструкция по сборке winPE](https://github.com/mitmih/Wenix/wiki/Инструкция-по-сборке-winPE)
 
-[Известные проблемы / Known Issues](https://github.com/mitmih/Wenix/issues?q=is%3Aissue):
-* [В работе / Open](https://github.com/mitmih/Wenix/issues?q=is%3Aissue+is%3Aopen)
-* [Исправлено / Closed](https://github.com/mitmih/Wenix/issues?q=is%3Aissue+is%3Aclosed)
+[История изменений](https://github.com/mitmih/Wenix/wiki/История-изменений)
+
+[Известные проблемы](https://github.com/mitmih/Wenix/issues?q=is%3Aissue):
+
