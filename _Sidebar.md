@@ -1,0 +1,1 @@
+[Минимальные требования](https://github.com/mitmih/Wenix.wiki.git)
