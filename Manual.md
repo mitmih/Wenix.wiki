@@ -168,6 +168,9 @@ Wenix - это набор PowerShell / cmd скриптов и конфигов 
 
 по-умолчанию в конфиге `Wenix-Config.psm1` описана разметка 101+ GB ЖД на три раздела
 
-## <a name="section-header">Section Header</a>
+## <a name="section-header">Заголовок Секции</a>
 
-Section Header
+текст
+
+секции
+
