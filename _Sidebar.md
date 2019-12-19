@@ -5,4 +5,4 @@
 * [Сетевая установка](https://github.com/mitmih/Wenix/wiki/Инструкция#Сетевая-установка)
 * [Локальная установка](https://github.com/mitmih/Wenix/wiki/Инструкция#Локальная-установка)
 
-[История изменений](https://github.com/mitmih/Wenix/wiki/Инструкция)
+[История изменений](https://github.com/mitmih/Wenix/wiki/История-изменений)
