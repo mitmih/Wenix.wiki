@@ -1,14 +1,18 @@
-[Инструкция по применению](https://github.com/mitmih/Wenix/wiki/Инструкция-по-применению)
+[Инструкция по применению](https://github.com/mitmih/Wenix/wiki/Manual)
 
-* [О проекте](https://github.com/mitmih/Wenix/wiki/Инструкция-по-применению#О-проекте)
+* [О проекте](https://github.com/mitmih/Wenix/wiki/Manual#about)
 
-* [Подготовка](https://github.com/mitmih/Wenix/wiki/Инструкция-по-применению#Подготовка)
+* [Преимущества](https://github.com/mitmih/Wenix/wiki/Manual#Benefits)
 
-* [Сетевая установка](https://github.com/mitmih/Wenix/wiki/Инструкция-по-применению#Сетевая-установка)
+* [Принцип работы](https://github.com/mitmih/Wenix/wiki/Manual#howto)
 
-* [Локальная установка](https://github.com/mitmih/Wenix/wiki/Инструкция-по-применению#Локальная-установка)
+* [Подготовка](https://github.com/mitmih/Wenix/wiki/Manual#prepare)
 
-* [Минимальные требования](https://github.com/mitmih/Wenix/wiki/Инструкция-по-применению#Минимальные-требования)
+* [Сетевая установка](https://github.com/mitmih/Wenix/wiki/Manual#network-install)
+
+* [Локальная установка](https://github.com/mitmih/Wenix/wiki/Manual#local-install)
+
+* [Минимальные требования](https://github.com/mitmih/Wenix/wiki/Manual#minimum-requirements)
 
 
 [Инструкция по сборке winPE](https://github.com/mitmih/Wenix/wiki/Инструкция-по-сборке-winPE)
