@@ -15,10 +15,3 @@
 
 
 [История изменений](https://github.com/mitmih/Wenix/wiki/История-изменений)
-
-
-[Известные проблемы](https://github.com/mitmih/Wenix/issues?q=is%3Aissue):
-
-* [В работе](https://github.com/mitmih/Wenix/issues?q=is%3Aissue+is%3Aopen)
-
-* [Исправлено](https://github.com/mitmih/Wenix/issues?q=is%3Aissue+is%3Aclosed)
