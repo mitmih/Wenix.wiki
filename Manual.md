@@ -158,7 +158,8 @@ Wenix - это набор PowerShell / cmd скриптов и конфигов 
 </details>
 
 
-## [Минимальные требования](#minimum-requirements)
+## <a name="minimum-requirements">Минимальные требования</a>
+<!-- ## [Минимальные требования](#minimum-requirements) -->
 
     Оперативная память / RAM:     2 GB
     Процессор / CPU:              Intel Core 2 Duo E7500
@@ -168,10 +169,3 @@ Wenix - это набор PowerShell / cmd скриптов и конфигов 
 для использования 60 GB SSD нужно переопределить разметку ЖД
 
 по-умолчанию в конфиге `Wenix-Config.psm1` описана разметка 101+ GB ЖД на три раздела
-
-## <a name="section-header">Заголовок Секции</a>
-
-текст
-
-секции
-
