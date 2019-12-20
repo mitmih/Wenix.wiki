@@ -141,7 +141,7 @@ Wenix представляет собой набор PowerShell / cmd скрип
 
 
 ## <a name="benefits">[Преимущества перед классическими способами](#benefits)</a> ([ ⇈ ](#up))
-<details><summary>использован LTI (Lite Touch Install) подход - установка ОС требует минимум действий со стороны пользователя
+<details><summary>использован <strong>LTI (Lite Touch Install) подход</strong> - установка ОС требует минимум действий со стороны пользователя
     </summary>
 
     
