@@ -87,9 +87,6 @@ Wenix запускается и работает с RAM-диска, которо
 Это позволяет безболезненно переходить `7 x32/x64 <-> 10 x32/x64`, при наличии соответствующих лицензий и wim-образов.
 </details>
 
-<details><summary>
-</summary></details>
-
 <details><summary>этапы подготовки / установки независимы и разделены во времени
     </summary>
 
@@ -216,32 +213,12 @@ Wenix запускается и работает с RAM-диска, которо
 
 ## <a name="screenshots">[Скриншоты](#screenshots)</a> ([ ⇈ ](#up))
 
-<details>
-    <summary>
-    </summary>
+<details><summary></summary></details>
 
-</details>
+<details><summary></summary></details>
 
-<details>
-    <summary>
-    </summary>
+<details><summary></summary></details>
 
-</details>
+<details><summary></summary></details>
 
-<details>
-    <summary>
-    </summary>
-
-</details>
-
-<details>
-    <summary>
-    </summary>
-
-</details>
-
-<details>
-    <summary>
-    </summary>
-
-</details>
+<details><summary></summary></details>
