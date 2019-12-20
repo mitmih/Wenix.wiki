@@ -215,7 +215,7 @@ Wenix запускается и работает с RAM-диска, которо
 
 <details><summary>01</summary>
 
-![01]("./images/01 bootmgr w7.png")
+![2nd boot entry, Windows 7 boot manager]("https://github.com/mitmih/Wenix/wiki//images/01 bootmgr w7.png")
 </details>
 
 <details><summary></summary></details>
