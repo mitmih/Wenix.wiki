@@ -84,10 +84,10 @@ Wenix - это набор PowerShell / cmd скриптов и конфигов 
             │
             └───PE\
                 ├──Wenix\
-                │   ├──Wenix-Config.psm1
-                │   ├──Wenix-Helpers.psm1
-                │   ├──Wenix.psm1
-                │   └──Wenix.psd1
+                │  ├──Wenix-Config.psm1
+                │  ├──Wenix-Helpers.psm1
+                │  ├──Wenix.psm1
+                │  └──Wenix.psd1
                 │
                 ├──Add-2nd_boot_entry.cmd
                 ├──boot.sdi
