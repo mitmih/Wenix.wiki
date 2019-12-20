@@ -212,28 +212,15 @@ Wenix запускается и работает с RAM-диска, которо
 
 
 ## <a name="screenshots">[Скриншоты](#screenshots)</a> ([ ⇈ ](#up))
-<details><summary>2й пункт в менеджере загрузки ОС Windows 7</summary>
+<details><summary>2й пункт менеджера загрузки, ОС Windows 7</summary>
 [[/images/01_bootmgr_w7.png|2й пункт в менеджере загрузки ОС Windows 7]]
 </details>
 
-<details><summary>2й пункт в менеджере загрузки ОС Windows 10</summary>
+<details><summary>2й пункт менеджера загрузки, ОС Windows 10</summary>
 [[/images/01_bootmgr_w10.png|2й пункт в менеджере загрузки ОС Windows 7]]
 </details>
 
-<details><summary></summary></details>
+<details><summary>Загружен PowerShell - оболочка winPE</summary>
+[[/images/02_shell_loaded.png | Загружен PowerShell - оболочка winPE]]
+</details>
 
-<details><summary></summary></details>
-
-<details><summary></summary></details>
-
-<details><summary></summary></details>
-
-<details><summary></summary></details>
-
-<details><summary></summary></details>
-
-<details><summary></summary></details>
-
-<details><summary></summary></details>
-
-<details><summary></summary></details>
