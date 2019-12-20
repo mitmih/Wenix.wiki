@@ -212,15 +212,24 @@ Wenix запускается и работает с RAM-диска, которо
 
 
 ## <a name="screenshots">[Скриншоты](#screenshots)</a> ([ ⇈ ](#up))
-<details><summary>2й пункт менеджера загрузки, ОС Windows 7</summary>
-[[/images/01_bootmgr_w7.png|2й пункт в менеджере загрузки ОС Windows 7]]
+<details><summary>Выбор загрузки в RAM-диск, ОС Windows 7</summary>
+[[/images/01_bootmgr_w7.png | Выбор загрузки в RAM-диск, ОС Windows 7]]
 </details>
 
-<details><summary>2й пункт менеджера загрузки, ОС Windows 10</summary>
-[[/images/01_bootmgr_w10.png|2й пункт в менеджере загрузки ОС Windows 7]]
+<details><summary>Выбор загрузки в RAM-диск, ОС Windows 10</summary>
+[[/images/01_bootmgr_w10.png | Выбор загрузки в RAM-диск, ОС Windows 7]]
 </details>
 
-<details><summary>Загружен PowerShell - оболочка winPE</summary>
-[[/images/02_shell_loaded.png | Загружен PowerShell - оболочка winPE]]
+<details><summary>Загружена оболочка winPE - PowerShell - ожидается запуск модуля Wenix</summary>
+[[/images/02_shell_loaded.png | Загружена оболочка winPE - PowerShell - ожидается запуск модуля Wenix]]
+</details>
+
+<details><summary>Запущено развертывание ОС</summary>
+
+Выбрана установка Windows 10 - *1й раз нажали 0*
+
+Доступно два жёстких диска - был выбран 0й (нумерация с нуля) - *2й раз нажали 0, затем Enter*
+
+[[/images/03_deploy_launched.png | Запущено развертывание ОС]]
 </details>
 
