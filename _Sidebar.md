@@ -2,13 +2,13 @@
 
 * [О проекте](https://github.com/mitmih/Wenix/wiki/Manual#about)
 
+* [Преимущества](https://github.com/mitmih/Wenix/wiki/Manual#benefits)
+
 * [Скриншоты](https://github.com/mitmih/Wenix/wiki/Manual#screenshots)
 
-* [Принцип работы](https://github.com/mitmih/Wenix/wiki/Manual#HowTo)
+* [Внутреннее устройство](https://github.com/mitmih/Wenix/wiki/Manual#HowTo)
 
-* [Принцип работы, подробнее](https://github.com/mitmih/Wenix/wiki/Manual#howto-detail)
-
-* [Преимущества](https://github.com/mitmih/Wenix/wiki/Manual#benefits)
+* [Способы использования](https://github.com/mitmih/Wenix/wiki/Manual#WayToUse)
 
 * [Минимальные требования](https://github.com/mitmih/Wenix/wiki/Manual#minimum-requirements)
 
