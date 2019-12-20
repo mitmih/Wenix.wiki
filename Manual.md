@@ -63,7 +63,7 @@ Wenix - это набор PowerShell / cmd скриптов и конфигов 
 * не требуется развёртывание / поддержка локальных MDT / WDS / PXE серверов
 
 
-## <a name="howto-short">Принцип работы, кратко</a> ([ ⇈ ](#up))
+## <a name="howto-short">[Принцип работы, кратко](#howto-short)</a> ([ ⇈ ](#up))
 <!-- ## [Принцип работы](#howto-short) -->
 
 Вся работа Wenix\`а построена вокруг **жёстко заданной структуры** папок и файлов в корне локального диска / сетевой папки / флешки
@@ -133,11 +133,10 @@ Wenix - это набор PowerShell / cmd скриптов и конфигов 
 - и совсем не обязательно, но если очень хочется, то свежую версию Wenix\`а можно закинуть также на локальный диск либо флешку `<*>:\.IT\PE\Wenix\*.*`
 
 
-## <a name="howto-detail">Принцип работы, подробнее</a> ([ ⇈ ](#up))
+## <a name="howto-detail">[Принцип работы, подробнее](#howto-detail)</a> ([ ⇈ ](#up))
 
 
-## <a name="prepare">Подготовка</a> ([ ⇈ ](#up))
-<!-- ## [Подготовка](#prepare) -->
+## <a name="prepare">[Подготовка](#prepare)</a> ([ ⇈ ](#up))
 
 <details>
     <summary>скопировать WinPE на целевой компьютер</summary>
@@ -152,11 +151,9 @@ Wenix - это набор PowerShell / cmd скриптов и конфигов 
 </details>
 
 
-## <a name="network-install">Сетевая установка</a> ([ ⇈ ](#up))
-<!-- ## [Сетевая установка](#network-install) -->
+## <a name="network-install">[Сетевая установка](#network-install)</a> ([ ⇈ ](#up))
 
-## <a name="local-install">Локальная установка</a> ([ ⇈ ](#up))
-<!-- ## [Локальная установка](#local-install) -->
+## <a name="local-install">[Локальная установка](#local-install)</a> ([ ⇈ ](#up))
 
 <details>
     <summary>с флешки</summary>
@@ -169,8 +166,7 @@ Wenix - это набор PowerShell / cmd скриптов и конфигов 
 </details>
 
 
-## <a name="minimum-requirements">Минимальные требования</a> ([ ⇈ ](#up))
-<!-- ## [Минимальные требования](#minimum-requirements) -->
+## <a name="minimum-requirements">[Минимальные требования](#minimum-requirements</a> ([ ⇈ ](#up))
 
     Оперативная память / RAM:     2 GB
     Процессор / CPU:              Intel Core 2 Duo E7500
@@ -182,7 +178,7 @@ Wenix - это набор PowerShell / cmd скриптов и конфигов 
 по-умолчанию в конфиге `Wenix-Config.psm1` описана разметка 101+ GB ЖД на три раздела
 
 
-## <a name="screenshots">Скриншоты</a> ([ ⇈ ](#up))
+## <a name="screenshots">[Скриншоты](#screenshots)</a> ([ ⇈ ](#up))
 
 <details>
     <summary>
