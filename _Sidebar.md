@@ -4,7 +4,9 @@
 
 * [Преимущества](https://github.com/mitmih/Wenix/wiki/Manual#benefits)
 
-* [Принцип работы](https://github.com/mitmih/Wenix/wiki/Manual#howto)
+* [Принцип работы, кратко](https://github.com/mitmih/Wenix/wiki/Manual#howto-short)
+
+* [Принцип работы, подробнее](https://github.com/mitmih/Wenix/wiki/Manual#howto-detail)
 
 * [Подготовка](https://github.com/mitmih/Wenix/wiki/Manual#prepare)
 
@@ -13,6 +15,8 @@
 * [Локальная установка](https://github.com/mitmih/Wenix/wiki/Manual#local-install)
 
 * [Минимальные требования](https://github.com/mitmih/Wenix/wiki/Manual#minimum-requirements)
+
+* [Скриншоты](https://github.com/mitmih/Wenix/wiki/Manual#screenshots)
 
 
 [Инструкция по сборке winPE](https://github.com/mitmih/Wenix/wiki/Build-WinPE)
