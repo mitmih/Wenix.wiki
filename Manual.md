@@ -221,7 +221,7 @@ Wenix запускается и работает с RAM-диска, которо
 </details>
 
 <details><summary>Загружена оболочка winPE - PowerShell - ожидается запуск модуля Wenix</summary>
-[[/images/02_shell_loaded.png | Загружена оболочка winPE - PowerShell - ожидается запуск модуля Wenix]]
+[[/images/02_Wenix_loaded.png | Загружена оболочка winPE - PowerShell - ожидается запуск модуля Wenix]]
 </details>
 
 <details><summary>Запущено развертывание ОС</summary>
@@ -235,5 +235,13 @@ Wenix запускается и работает с RAM-диска, которо
 
 <details><summary>Проверяется wim-образ из локальной сети</summary>
 [[/images/04_check_net_source.png | Проверяется wim-образ из локальной сети]]
+</details>
+
+<details><summary>Подготовка диска</summary>
+
+
+
+[[/images/05_hd_remapping.png | Подготовка диска]]
+
 </details>
 
