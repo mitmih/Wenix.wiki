@@ -213,6 +213,19 @@ Wenix запускается и работает с RAM-диска, которо
 
 ## <a name="screenshots">[Скриншоты](#screenshots)</a> ([ ⇈ ](#up))
 
+<details><summary>01</summary>
+
+![01]("./images/01 bootmgr w7.png")
+</details>
+
+<details><summary></summary></details>
+
+<details><summary></summary></details>
+
+<details><summary></summary></details>
+
+<details><summary></summary></details>
+
 <details><summary></summary></details>
 
 <details><summary></summary></details>
