@@ -245,7 +245,7 @@ Wenix запускается и работает с RAM-диска, которо
 ## <a name="WayToUse">[Способы использования](#WayToUse)</a> ([ ⇈ ](#up))
 
 
-## <a name="minimum-requirements">[Минимальные требования](#minimum-requirements</a> ([ ⇈ ](#up))
+## <a name="minimum-requirements">[Минимальные требования](#minimum-requirements)</a> ([ ⇈ ](#up))
 
     Оперативная память / RAM:     2 GB
     Процессор / CPU:              Intel Core 2 Duo E7500
