@@ -4,7 +4,7 @@
 
 * [Скриншоты](https://github.com/mitmih/Wenix/wiki/Manual#screenshots)
 
-* [Принцип работы, кратко](https://github.com/mitmih/Wenix/wiki/Manual#howto-short)
+* [Принцип работы](https://github.com/mitmih/Wenix/wiki/Manual#HowTo)
 
 * [Принцип работы, подробнее](https://github.com/mitmih/Wenix/wiki/Manual#howto-detail)
 
