@@ -216,6 +216,10 @@ Wenix запускается и работает с RAM-диска, которо
 [[/images/01_bootmgr_w7.png|2й пункт в менеджере загрузки ОС Windows 7]]
 </details>
 
+<details><summary>2й пункт в менеджере загрузки ОС Windows 10</summary>
+[[/images/01_bootmgr_w10.png|2й пункт в менеджере загрузки ОС Windows 7]]
+</details>
+
 <details><summary></summary></details>
 
 <details><summary></summary></details>
