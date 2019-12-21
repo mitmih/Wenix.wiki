@@ -108,13 +108,13 @@ Wenix запускается и работает с RAM-диска, которо
 [[/images/02_Wenix_loaded.png | Запуск Wenix]]
 </details>
 
-<details><summary>Начало развёртывания</summary>
+<details><summary>Запуск развёртывания</summary>
 
 * <kbd>0</kbd> - установка Windows 10
 
 * <kbd>0</kbd>, <kbd>↵ Enter</kbd> - на первый из 2х доступных жестких дисков, нумерация с нуля
 
-[[/images/03_deploy_launched.png | Начало развёртывания]]
+[[/images/03_deploy_launched.png | Запуск развёртывания]]
 </details>
 
 <details><summary>Проверка сетевых источников</summary>
