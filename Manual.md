@@ -104,8 +104,8 @@ Wenix запускается и работает с RAM-диска, которо
 [[/images/01_bootmgr_w10.png | Выбор загрузки в RAM-диск, ОС Windows 7]]
 </details>
 
-<details><summary>Запущен Wenix</summary>
-[[/images/02_Wenix_loaded.png | Запущен Wenix]]
+<details><summary>Запуск Wenix</summary>
+[[/images/02_Wenix_loaded.png | Запуск Wenix]]
 </details>
 
 <details><summary>Начало развёртывания</summary>
