@@ -1,7 +1,7 @@
 <a name="up"></a>
 
 
-## <a name="about">[О проекте](#about)</a> ([ ⇈ ](#up))
+## <a name="about">[О проекте](#about)</a> [ <kbd>⇈</kbd> ](#up)
 
 Wenix представляет собой набор PowerShell / cmd скриптов и конфигов ПО, расширяющих функционал стандартной winPE
 
@@ -18,7 +18,7 @@ Wenix представляет собой набор PowerShell / cmd скрип
 Впрочем, Wenix вполне применим и к компьютерам в домшней сети.
 
 
-## <a name="benefits">[Преимущества перед традиционными способами](#benefits)</a> ([ ⇈ ](#up))
+## <a name="benefits">[Преимущества перед традиционными способами](#benefits)</a> [ <kbd>⇈</kbd> ](#up)
 <details><summary>использован <strong>LTI (Lite Touch Install) подход</strong> - установка ОС требует минимум действий со стороны пользователя
     </summary>
 
@@ -95,7 +95,7 @@ Wenix запускается и работает с RAM-диска, которо
 Таким образом загрузка ОС с выбранного ЖД определяется только настройками BIOS и не будет зависеть от дальнейшего наличия / отсутствия других ЖД со своими BCD-конфигурациями.
 </details>
 
-## <a name="screenshots">[Скриншоты](#screenshots)</a> ([ ⇈ ](#up))
+## <a name="screenshots">[Скриншоты](#screenshots)</a> [ <kbd>⇈</kbd> ](#up)
 <details><summary>Выбор загрузки в RAM-диск, ОС Windows 7</summary>
 [[/images/01_bootmgr_w7.png | Выбор загрузки в RAM-диск, ОС Windows 7]]
 </details>
@@ -146,7 +146,7 @@ Wenix запускается и работает с RAM-диска, которо
 </details>
 
 
-## <a name="HowTo">[Внутреннее устройство](#HowTo)</a> ([ ⇈ ](#up))
+## <a name="HowTo">[Внутреннее устройство](#HowTo)</a> [ <kbd>⇈</kbd> ](#up)
 
 ### Структура файлов / папок
 
@@ -280,10 +280,10 @@ Wenix запускается и работает с RAM-диска, которо
 
 
 
-## <a name="WayToUse">[Способы использования](#WayToUse)</a> ([ ⇈ ](#up))
+## <a name="WayToUse">[Способы использования](#WayToUse)</a> [ <kbd>⇈</kbd> ](#up)
 
 
-## <a name="minimum-requirements">[Минимальные требования](#minimum-requirements)</a> ([ ⇈ ](#up))
+## <a name="minimum-requirements">[Минимальные требования](#minimum-requirements)</a> [ <kbd>⇈</kbd> ](#up)
 
     Оперативная память / RAM:     2 GB
     Процессор / CPU:              Intel Core 2 Duo E7500
