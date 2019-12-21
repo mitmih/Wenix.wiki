@@ -104,17 +104,17 @@ Wenix запускается и работает с RAM-диска, которо
 [[/images/01_bootmgr_w10.png | Выбор загрузки в RAM-диск, ОС Windows 7]]
 </details>
 
-<details><summary>Wenix загружеш, готов к работе</summary>
-[[/images/02_Wenix_loaded.png | Wenix загружеш, готов к работе]]
+<details><summary>Запущен Wenix</summary>
+[[/images/02_Wenix_loaded.png | Запущен Wenix]]
 </details>
 
-<details><summary>Запущено развертывание ОС</summary>
+<details><summary>Начало развёртывания</summary>
 
-* Выбрана установка Windows 10 - *1й раз нажали 0*
+* <kbd>0</kbd> - установка Windows 10
 
-* Выбран первый из 2х доступных жестких дисков - *2й раз нажали 0, затем Enter* - нумерация с нуля
+* <kbd>0</kbd>, <kbd>↵ Enter</kbd> - на первый из 2х доступных жестких дисков, нумерация с нуля
 
-[[/images/03_deploy_launched.png | Запущено развертывание ОС]]
+[[/images/03_deploy_launched.png | Начало развёртывания]]
 </details>
 
 <details><summary>Проверяется wim-образ из локальной сети</summary>
@@ -143,6 +143,10 @@ Wenix запускается и работает с RAM-диска, которо
 
 <details><summary>PE / OS wim-образы развёрнуты успешно, компьютер будет перезагружен</summary>
 [[/images/07_completed_OK.png | PE / OS wim-образы развёрнуты успешно, компьютер будет перезагружен]]
+</details>
+
+<details><summary>Использование удалённого подключения</summary>
+[[/images/08_using_uvnc.png | Использование удалённого подключения]]
 </details>
 
 
@@ -305,8 +309,6 @@ Wenix запускается и работает с RAM-диска, которо
 Целевой компьютер использует полученный по dhcp IP адрес шлюза для фильтрации списка, таким образом в работу попадают локальные сетевые источники, а удалённые отбрасываются.
 
 Учетные данные **рекомендуется** указывать в base64-кодировке. Для конвертации BootStrap.csv **plaintext** ⮂ BootStrap.csv **base64** используйте `.\Wenix\scripts_helpers\NetConfig-Convert.ps1`.
-
-
 </details>
 
 <details><summary>  <code>  </code>
