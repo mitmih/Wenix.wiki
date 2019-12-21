@@ -311,14 +311,16 @@ Wenix запускается и работает с RAM-диска, которо
 <details><summary>Настройки WinPE
 </summary>
 
+Необходимы на этапе сборки WinPE `boot.wim`
+
 * `.\winPE\Windows\System32\winpeshl.ini`\
-запуск оболочки
+переопределение оболочки по-умолчанию, запуск
 
 * `.\winPE\Windows\System32\startnet.cmd`\
 инициализация сети, запуск удалёнки
 
 * `.\winPE\Windows\System32\config\systemprofile\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1`\
-поиск новой версии и запуск PowerShell-модуля Wenix 
+поиск новой версии, обновление и запуск PowerShell-модуля Wenix 
 </details>
 
 <details><summary>Настройки дополнительного ПО
