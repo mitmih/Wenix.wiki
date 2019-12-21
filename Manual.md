@@ -311,21 +311,6 @@ Wenix запускается и работает с RAM-диска, которо
 Учетные данные **рекомендуется** указывать в base64-кодировке. Для конвертации BootStrap.csv **plaintext** ⮂ BootStrap.csv **base64** используйте `.\Wenix\scripts_helpers\NetConfig-Convert.ps1`.
 </details>
 
-<details><summary>  <code>  </code>
-</summary></details>
-
-
-
-
-
-
-
-
-<details><summary>
-</summary></details>
-
-
-
 
 ## <a name="WayToUse">[Способы использования](#WayToUse)</a> [ <kbd>↑</kbd> ](#up)
 
