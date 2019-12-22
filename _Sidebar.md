@@ -16,7 +16,7 @@
 
 * [Сценарии использования](https://github.com/mitmih/Wenix/wiki/Manual#WayToUse)
     
-    * [Сценарий 1](https://github.com/mitmih/Wenix/wiki/Manual#case1network)
+    * [Сетевой Сценарий](https://github.com/mitmih/Wenix/wiki/Manual#case1network)
 
 * [Минимальные требования](https://github.com/mitmih/Wenix/wiki/Manual#minimum-requirements)
 
