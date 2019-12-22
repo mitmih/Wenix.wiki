@@ -8,13 +8,13 @@
 
 * [Внутреннее устройство](https://github.com/mitmih/Wenix/wiki/Manual#HowTo)
     
-    * [Структура файлов / папок](https://github.com/mitmih/Wenix/wiki/Manual#FileStructureDescription)
+    * [Файловая структура](https://github.com/mitmih/Wenix/wiki/Manual#FileStructureDescription)
 
     * [Принцип работы](https://github.com/mitmih/Wenix/wiki/Manual#HowItWorks)
 
     * [Конфигурирование](https://github.com/mitmih/Wenix/wiki/Manual#ConfigHowTo)
 
-* [Способы использования](https://github.com/mitmih/Wenix/wiki/Manual#WayToUse)
+* [Сценарии использования](https://github.com/mitmih/Wenix/wiki/Manual#WayToUse)
 
 * [Минимальные требования](https://github.com/mitmih/Wenix/wiki/Manual#minimum-requirements)
 
