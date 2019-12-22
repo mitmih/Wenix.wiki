@@ -382,30 +382,30 @@ Wenix предлагает несколько сценариев использ�
         ```
 4. Скопировать сетевой конфиг на второй компьютер в папку с RAM-диском `C:\.IT\PE\BootStrap.csv`
 
-**PROFIT! Второй компьютер готов к перезагрузке в WinPE и применению Wenix\`а для сетевого обновления!**
+<details><summary>
+<strong>PROFIT! Второй компьютер готов к перезагрузке в WinPE и применению Wenix для сетевого обновления!
+</strong>
+</summary>
 
-Это можно сделать прямо из командной строки (открытой с повышенными привилегиями):
-    
-1. находим идентификатор `Windows PE RAM Disk` в boot-меню:
+Это можно сделать прямо из командной строки, открытой с повышенными привилегиями:
+
+1. находим `win_pe_guid` - идентификатор `Windows PE RAM Disk` в boot-меню:
     
     <pre>bcdedit /enum</pre>
     
 2. **временно** меняем порядок загрузки - в следующий раз загрузится WinPE
     
-    <pre>bcdedit /bootsequence {<uniq_guid>}</pre>
-
-    где `<uniq_guid>` тот самый идентификатор
+    <pre>bcdedit /bootsequence {win_pe_guid}</pre>
 
 3. перезагружаем компьютер
 
     <pre>shutdown -r -t 0</pre>
+</details>
+
+### <a name="case2StandaloneBootFlashDrive">[Сценарий 2 - развёртывание ОС c **автономной** загрузочной флешки](#case2StandaloneBootFlashDrive)</a> [ <kbd>↑</kbd> ](#WayToUse)
 
 
-<!-- ### <a name="case1network">[Сценарий 1 - сетевое развёртывание ОС](#case1network)</a> [ <kbd>↑</kbd> ](#WayToUse) -->
-
-<!-- case2StandaloneBootFlashDrive -->
-
-<!-- case3BootFlashDrive -->
+### <a name="case3BootFlashDrive">[Сценарий 1 - сетевое развёртывание ОС](#case3BootFlashDrive)</a> [ <kbd>↑</kbd> ](#WayToUse)
 
 
 

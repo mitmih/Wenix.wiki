@@ -16,7 +16,11 @@
 
 * [Сценарии использования](https://github.com/mitmih/Wenix/wiki/Manual#WayToUse)
     
-    * [Сетевой Сценарий](https://github.com/mitmih/Wenix/wiki/Manual#case1network)
+    * [Сценарий 1, сетевой](https://github.com/mitmih/Wenix/wiki/Manual#case1network)
+
+    * [Сценарий 2, full-флешка](https://github.com/mitmih/Wenix/wiki/Manual#case2StandaloneBootFlashDrive)
+
+    * [Сценарий 3, winPE-флешка](https://github.com/mitmih/Wenix/wiki/Manual#case3BootFlashDrive)
 
 * [Минимальные требования](https://github.com/mitmih/Wenix/wiki/Manual#minimum-requirements)
 
