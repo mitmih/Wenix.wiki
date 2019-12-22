@@ -18,9 +18,9 @@
     
     * [Сценарий 1, сетевой](https://github.com/mitmih/Wenix/wiki/Manual#case1network)
 
-    * [Сценарий 2, full-флешка](https://github.com/mitmih/Wenix/wiki/Manual#case2StandaloneBootFlashDrive)
+    * [Сценарий 2, winPE-флешка](https://github.com/mitmih/Wenix/wiki/Manual#case2BootFlashDrive)
 
-    * [Сценарий 3, winPE-флешка](https://github.com/mitmih/Wenix/wiki/Manual#case3BootFlashDrive)
+    * [Сценарий 3, full-флешка](https://github.com/mitmih/Wenix/wiki/Manual#case3StandaloneBootFlashDrive)
 
 * [Минимальные требования](https://github.com/mitmih/Wenix/wiki/Manual#minimum-requirements)
 
