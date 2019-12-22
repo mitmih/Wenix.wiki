@@ -1,6 +1,6 @@
-## Кратко
-
 протестирована сборка winPE x64 в ОС Windows 10 x64
+
+## Кратко
 
 - [скачать и установить Windows ADK, Windows PE add-on for the ADK](https://docs.microsoft.com/en-us/windows-hardware/get-started/adk-install)
 
